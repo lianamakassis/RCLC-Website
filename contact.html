@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riverside Children's Learning Centre | Contact &amp; Enquiries</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo-sun.png" alt="RCLC Logo" />
+        <span>RCLC</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="art.html">Art &amp; Creative Classes</a>
+        <a href="languages.html">Language Learning Programmes</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="section container">
+    <h1>Contact &amp; Enquiries</h1>
+    <p class="lead">Amman Centre — Open Saturday to Thursday, 9:00 AM – 6:00 PM.</p>
+
+    <form id="enquiry-form" class="enquiry-form" novalidate>
+      <div class="form-group">
+        <label for="parent-name">Parent / Guardian Name</label>
+        <input id="parent-name" name="name" type="text" required />
+      </div>
+
+      <div class="form-group">
+        <label for="parent-email">Email Address</label>
+        <input id="parent-email" name="email" type="email" required />
+      </div>
+
+      <div class="form-group">
+        <label for="programme">Programme</label>
+        <select id="programme" name="programme" required>
+          <option value="">Select a programme</option>
+          <option value="art">Art &amp; Creative Classes</option>
+          <option value="languages">Language Learning Programmes</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="details">Enquiry Details</label>
+        <textarea id="details" name="details" rows="5" required></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary">Send Enquiry</button>
+      <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="YouTube">YT</a>
+          <a href="#" aria-label="X">X</a>
+        </div>
+      </div>
+      <div class="footer-brand-note">
+        <h4>Riverside Children’s Learning Centre</h4>
+        <p>A warm, inclusive space for art, language, and creativity in Amman.</p>
+      </div>
+    </div>
+
+    <hr class="footer-divider" />
+
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>About RCLC</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#programmes">Our Programmes</a></li>
+          <li><a href="art.html">Events &amp; Exhibitions</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Creative Classes</h4>
+        <ul>
+          <li><a href="art.html">Drawing &amp; Painting</a></li>
+          <li><a href="art.html">Mandala &amp; Pattern Design</a></li>
+          <li><a href="art.html">Storybook Collage</a></li>
+          <li><a href="art.html">Mixed Media Sculpture</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Languages</h4>
+        <ul>
+          <li><a href="languages.html">Arabic: Story &amp; Calligraphy</a></li>
+          <li><a href="languages.html">English: Phonics &amp; Drama</a></li>
+          <li><a href="languages.html">French: Junior Conversation</a></li>
+          <li><a href="contact.html">Enquiry &amp; Registration</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact With Us</h4>
+        <ul>
+          <li>Location: Amman, Jordan</li>
+          <li>Hours: Sat – Thu, 9:00 AM – 6:00 PM</li>
+          <li>Email: <a href="mailto:info@rclc-amman.org">info@rclc-amman.org</a></li>
+          <li>Phone: <a href="tel:+96265000000">+962 6 500 0000</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Riverside Children’s Learning Centre (RCLC) — Amman, Jordan.</p>
+    </div>
+  </footer>
+</body>
+</html>
